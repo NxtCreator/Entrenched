@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cp2hphm1x5q5"]
 
 [ext_resource type="PackedScene" uid="uid://c3jr2yuaga5ai" path="res://scenes/main.tscn" id="1_uwrxv"]
-[ext_resource type="Script" uid="uid://c0rushfrqhkr8" path="res://scenes/game.gd" id="1_yqjtg"]
+[ext_resource type="Script" uid="uid://c0rushfrqhkr8" path="res://scripts/game.gd" id="1_yqjtg"]
 
 [node name="Game" type="Control" unique_id=452249161]
 layout_mode = 3

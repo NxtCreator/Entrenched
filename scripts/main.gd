@@ -6,13 +6,13 @@ const ORE_CHANCE := 0.03
 
 var generated_to := -1
 
+signal gold_changed(total: int)
+
 func _ready() -> void:
 	_extend_to(AHEAD)
-	$Player.gold_changed.connect(_on_gold_changed)
+	$Player.gold_changed.connect(gold_changed.emit)
 	
 
-func _on_gold_changed(total: int):
-	$HUD/GoldLabel.text = str(total)
 
 func _process(_delta: float) -> void:
 	var py: int = $Ground.local_to_map($Ground.to_local($Player.global_position)).y
