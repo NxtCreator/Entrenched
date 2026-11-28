@@ -11,18 +11,15 @@ config_version=5
 [application]
 
 config/name="Entrenched"
-run/main_scene="uid://c3jr2yuaga5ai"
+run/main_scene="uid://cp2hphm1x5q5"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
 [display]
 
-window/size/viewport_width=272
-window/size/viewport_height=144
-window/size/window_width_override=1088
-window/size/window_height_override=576
-window/stretch/mode="viewport"
-window/stretch/scale_mode="integer"
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
 
 [editor_plugins]
 

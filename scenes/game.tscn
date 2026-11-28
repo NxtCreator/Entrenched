@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://cp2hphm1x5q5"]
+
+[ext_resource type="PackedScene" uid="uid://c3jr2yuaga5ai" path="res://scenes/main.tscn" id="1_uwrxv"]
+[ext_resource type="Script" uid="uid://c0rushfrqhkr8" path="res://scenes/game.gd" id="1_yqjtg"]
+
+[node name="Game" type="Control" unique_id=452249161]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_yqjtg")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1658028310]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.12156863, 0.12156863, 0.15294118, 1)
+
+[node name="GameView" type="SubViewportContainer" parent="." unique_id=154719153]
+texture_filter = 1
+layout_mode = 0
+offset_left = 232.0
+offset_right = 1048.0
+offset_bottom = 432.0
+stretch = true
+stretch_shrink = 3
+
+[node name="SubViewport" type="SubViewport" parent="GameView" unique_id=420685755]
+handle_input_locally = false
+size = Vector2i(272, 144)
+render_target_update_mode = 4
+
+[node name="Main" parent="GameView/SubViewport" unique_id=1343634054 instance=ExtResource("1_uwrxv")]
+
+[node name="GoldLabel" type="Label" parent="." unique_id=316058002]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -40.0
+offset_bottom = 23.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 32
+text = "0"
